@@ -11,6 +11,14 @@
 
 > 12:04 a.m. You flipped me to the cool side three times — commit to a side, or I'm filing for custody of the blanket.
 
+## How it works
+
+`main.py` (pure Python standard library) builds the message from its three
+parts — the 12:04 a.m. timestamp, the cool-side-flipping grievance and the
+blanket-custody ultimatum — then checks the gate rules (one line, at most
+140 characters, ends with a period; the entry is 116 characters) before
+writing `/output/entry.txt`.
+
 ## Run it
 
 ```sh
